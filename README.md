@@ -4,9 +4,7 @@
 
 `2026.08.24 ~ 2026.09.11` · 4인 팀 프로젝트 (팀 "우수한 김다꾸리")
 
-> 이 레포는 팀 레포를 포크해, 제가 맡은 **Generation(답변 생성)** 파트 중심으로 재정리한 버전입니다.
-
-> 원본 팀 레포: [https://github.com/zldnfrjdi/rfp-rag-chatbot.git]
+> 이 레포는 [팀 레포](https://github.com/KongSeok/sprint-public-procurement-rag-assistant)를 포크해, 제가 맡은 **Generation(답변 생성)** 파트 중심으로 재정리한 버전입니다.
 
 ### 결과 요약
 
